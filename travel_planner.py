@@ -30,7 +30,7 @@ from dotenv import load_dotenv
 # 상수
 # --------------------------------------------------------------------------
 
-GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_MODEL = "gemini-3.5-flash"
 GEMINI_ENDPOINT = (
     "https://generativelanguage.googleapis.com/v1beta/models/"
     f"{GEMINI_MODEL}:generateContent"
@@ -41,7 +41,7 @@ KAKAO_CATEGORY_FOOD = "FD6"  # 음식점 카테고리 그룹 코드
 
 RESULTS_DIR = Path("results")
 REQUEST_TIMEOUT = 30  # 초
-RESTAURANTS_PER_CITY = 5
+REQUEST_TIMEOUT = 120  # 초
 
 REQUIRED_ENV_KEYS = ("GEMINI_API_KEY", "KAKAO_REST_API_KEY")
 
