@@ -1,0 +1,22 @@
+# === API 키 (가장 중요) ===
+# 공개 저장소에 한 번이라도 커밋되면 이후 파일을 지워도 히스토리에 남습니다.
+# 첫 커밋 전에 이 파일이 먼저 있어야 합니다.
+.env
+.env.local
+.env.*.local
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# === 에디터 / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 참고: results/ 는 제출물이므로 커밋합니다. 여기에 추가하지 마세요.
